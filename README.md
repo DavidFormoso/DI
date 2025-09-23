@@ -60,9 +60,6 @@ Se añaden de forma periódica nuevas funcionalidades como compras dentro de la 
 
 Ejemplo de interfaz (mockup):
 
-![Feed Instagram](https://via.placeholder.com/600x400.png?text=Feed+Instagram)  
-![Stories Instagram](https://via.placeholder.com/600x400.png?text=Stories+Instagram)
-
 ---
 
 ## Acceso al Proyecto
